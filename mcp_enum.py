@@ -281,7 +281,7 @@ async def main():
             try:
                 print(f"[+] Querying resource: {args.resource}")
 
-                result = await client.read_resource(args.resource)
+                result = await client.read_resource(f"resource://{args.resource}")
 
                 print("\n[+] Result:")
                 print(result)
